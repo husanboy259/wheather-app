@@ -19,11 +19,24 @@ export interface DailyWeather {
   temperature_2m_min: number[];
   precipitation_sum: number[];
   wind_speed_10m_max: number[];
+  sunrise: string[];
+  sunset: string[];
+}
+
+export interface HourlyWeather {
+  time: string[];
+  temperature_2m: number[];
+  weather_code: number[];
+  precipitation_probability: number[];
+  wind_speed_10m: number[];
+  relative_humidity_2m: number[];
+  is_day: number[];
 }
 
 export interface WeatherData {
   current: CurrentWeather;
   daily: DailyWeather;
+  hourly: HourlyWeather;
   timezone: string;
   latitude: number;
   longitude: number;
